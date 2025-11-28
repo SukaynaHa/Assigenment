@@ -1,0 +1,1 @@
+{"id": "rag_policy_beverages_return_days", "final_answer": 14, "sql": "", "confidence": 0.6, "explanation": "Extracted from product policy documentation.", "citations": ["product_policy::chunk0", "marketing_calendar::chunk1", "catalog::chunk0"]}
